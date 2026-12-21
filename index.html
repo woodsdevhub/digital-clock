@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TIMEZONE - A modern digital clock designed for precision, elegance and simplicity.">
+<title>TIMEZONE</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="video-background">
+<video autoplay muted loop playsinline id="backgroundVideo">
+<source src="assets/background.mp4" type="video/mp4">
+</video>
+</div>
+<div class="background-overlay"></div>
+<main class="clock-container">
+<header class="top-bar">
+<div class="brand">
+<div class="brand-icon"></div>
+<div class="brand-text">
+<h1>TIMEZONE</h1>
+</div>
+</div>
+<button
+id="themeToggle"
+class="theme-button"
+type="button"
+aria-label="Switch to light mode"
+title="Change theme">
+</button>
+</header>
+<section class="clock-introduction">
+<span class="section-label">
+</span>
+</section>
+<section class="clock-card">
+<div class="clock-heading">
+<span class="local-label">
+LOCAL TIME
+</span>
+<span class="live-indicator">
+<span class="live-dot"></span>
+LIVE
+</span>
+</div>
+<p id="greeting" class="greeting">
+Welcome
+</p>
+<div class="time-display">
+<span id="hours">--</span>
+<span class="separator">:</span>
+<span id="minutes">--</span>
+<span class="separator">:</span>
+<span id="seconds" class="seconds">--</span>
+<span id="period" class="period">AM</span>
+</div>
+<div class="date-display">
+<span id="dayName">Loading...</span>
+<span class="date-divider">•</span>
+<span id="fullDate">Loading date...</span>
+</div>
+<div class="clock-divider"></div>
+<div class="clock-footer">
+<div class="timezone-info">
+<div class="timezone-icon">
+◉
+</div>
+<div class="timezone-details">
+<span class="information-label">
+YOUR TIMEZONE
+</span>
+<p id="timezone">
+Detecting...
+</p>
+</div>
+</div>
+<div class="format-section">
+<span class="information-label">
+TIME FORMAT
+</span>
+<div class="format-controls">
+<button
+id="format12"
+class="format-button active"
+type="button">
+12H
+</button>
+<button
+id="format24"
+class="format-button"
+type="button">
+24H
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="bottom-information">
+</section>
+<footer class="main-footer">
+<div class="footer-brand">
+<h3>TIMEZONE</h3>
+<p>
+Time is more than numbers. It's everything.
+</p>
+</div>
+<div class="footer-bottom">
+<p>
+©TIMEZONE
+</p>
+</div>
+</footer>
+</main>
+</body>
+</html>
