@@ -17,20 +17,6 @@ box-sizing: border-box;
 --overlay-end: rgba(5, 8, 25, 0.80);
 --shadow: rgba(0, 0, 0, 0.35);
 }
-body.light {
---text: #202238;
---secondary: #62677c;
---accent: #7355d9;
---accent-strong: #6545d5;
---card-background: rgba(255, 255, 255, 0.78);
---card-border: rgba(255, 255, 255, 0.65);
---button-background: rgba(255, 255, 255, 0.55);
---divider: rgba(40, 40, 70, 0.14);
---overlay-start: rgba(225, 230, 245, 0.68);
---overlay-middle: rgba(235, 225, 255, 0.50);
---overlay-end: rgba(220, 225, 245, 0.72);
---shadow: rgba(25, 25, 60, 0.12);
-}
 body {
 min-height: 100vh;
 padding: 50px 25px;
@@ -101,20 +87,6 @@ font-size: 9px;
 font-weight: 600;
 letter-spacing: 2px;
 color: var(--secondary);
-}
-.theme-button {
-width: 48px;
-height: 48px;
-border-radius: 15px;
-border: 1px solid var(--card-border);
-background: var(--button-background);
-color: var(--text);
-font-size: 22px;
-cursor: pointer;
-transition: 0.3s ease;
-}
-.theme-button:hover {
-transform: rotate(20deg) scale(1.05);
 }
 .clock-introduction {
 max-width: 600px;
