@@ -6,7 +6,6 @@ const dayNameElement = document.getElementById("dayName");
 const fullDateElement = document.getElementById("fullDate");
 const greetingElement = document.getElementById("greeting");
 const timezoneElement = document.getElementById("timezone");
-const themeToggle = document.getElementById("themeToggle");
 const format12Button = document.getElementById("format12");
 const format24Button = document.getElementById("format24");
 let is24HourFormat = false;
@@ -36,16 +35,12 @@ fullDateElement.textContent = fullDate;
 const currentHour = now.getHours();
 if (currentHour < 12) {
 greetingElement.textContent = "Good morning. Make today count.";
-}
-else if (currentHour < 18) {
+} else if (currentHour < 18) {
 greetingElement.textContent = "Good afternoon. Stay focused.";
-}
-else{
+} else {
 greetingElement.textContent = "Good evening. Every moment matters.";
 }
-const timezone = Intl.DateTimeFormat()
-.resolvedOptions()
-.timeZone;
+const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone;
 timezoneElement.textContent = timezone || "Local Time";
 }
 format12Button.addEventListener("click", function () {
@@ -60,45 +55,7 @@ format24Button.classList.add("active");
 format12Button.classList.remove("active");
 updateClock();
 });
-function updateThemeButton() {
-const isLightMode = document.body.classList.contains("light");
-themeToggle.textContent = isLightMode ? "☾" : "☀";
-themeToggle.setAttribute(
-"aria-label",
-isLightMode ? "Switch to dark mode" : "Switch to light mode"
-);
-}
-themeToggle.addEventListener("click", function () {
-document.body.classList.toggle("light");
-const currentTheme = document.body.classList.contains("light")
-? "light"
-: "dark";
-try {
-localStorage.setItem("chronova-theme", currentTheme);
-}
-catch (error) {
-console.warn("Theme preference could not be saved.");
-}
-updateThemeButton();
-});
-function loadTheme() {
-let savedTheme = "dark";
-try {
-savedTheme = localStorage.getItem("chronova-theme") || "dark";
-}
-catch (error) {
-console.warn("Saved theme could not be loaded.");
-}
-if (savedTheme === "light") {
-document.body.classList.add("light");
-}
-else {
-document.body.classList.remove("light");
-}
-updateThemeButton();
-}
 function initializeClock() {
-loadTheme();
 updateClock();
 setInterval(updateClock, 1000);
 }
