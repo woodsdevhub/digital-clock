@@ -409,14 +409,27 @@ gap: 12px;
 }
 @media (max-width: 400px) {
 .time-display {
-font-size: 43px;
+font-size: clamp(30px, 10vw, 43px);
 gap: 2px;
+letter-spacing: -2px;
+flex-wrap: nowrap;
 }
 .period {
-font-size: 13px;
-margin-left: 5px;
+font-size: 12px;
+margin-left: 4px;
 }
 .brand-text h1 {
 font-size: 16px;
+}
+.clock-heading {
+gap: 10px;
+}
+.local-label {
+font-size: 9px;
+letter-spacing: 1px;
+}
+.live-indicator {
+font-size: 8px;
+gap: 5px;
 }
 }
