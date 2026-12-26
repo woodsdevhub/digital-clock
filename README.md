@@ -1,4 +1,4 @@
-# Digital Clock
+# TIMEZONE — Digital Clock
 
 A modern digital clock built with HTML, CSS and JavaScript.
 
